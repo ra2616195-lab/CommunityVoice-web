@@ -1,0 +1,29 @@
+# 🧩 تعليمات التثبيت وتشغيل المشروع (CommunityVoice)
+
+1. قم بتثبيت XAMPP على جهازك من موقع: https://www.apachefriends.org/
+2. شغّل خدمتي Apache و MySQL من لوحة تحكم XAMPP.
+3. افتح phpMyAdmin عبر المتصفح من الرابط:
+   http://localhost/phpmyadmin
+4. أنشئ قاعدة بيانات جديدة باسم:
+   communityvoice
+5. اضغط على "Import" واستورد ملف:
+   database.sql
+   الموجود داخل مجلد المشروع.
+6. انسخ مجلد المشروع بالكامل إلى المسار:
+   C:\xampp\htdocs\
+   بحيث يصبح المسار النهائي:
+   C:\xampp\htdocs\CommunityVoice\
+7. افتح الملف:
+   config/db.php
+   وتأكد من إعداد بيانات الاتصال بقاعدة البيانات بالشكل التالي:
+   - اسم المضيف: localhost
+   - المستخدم: root
+   - كلمة المرور: (اتركها فارغة)
+   - اسم قاعدة البيانات: communityvoice
+8. تأكد من وجود المجلد:
+   assets/uploads/
+   وأنه قابل للكتابة.
+9. شغّل المشروع بفتح المتصفح على الرابط:
+   http://localhost/CommunityVoice/
+أو باستخدام سيرفر PHP مدمج بالأمر:
+   php -S localhost:8000

@@ -1,0 +1,36 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.1"/>
+        </filter>
+    </defs>
+
+    <path d="M100 20C55.8172 20 20 55.8172 20 100C20 119.866 26.6022 137.95 37.5313 151.72L20.4853 179.515C19.7143 180.785 20.3701 182.443 21.7161 182.909C23.0621 183.376 24.6469 182.596 25.4179 181.326L42.5 153C58.8549 164.887 78.4828 171.18 100 171.18C144.183 171.18 180 135.363 180 91.18C180 47 144.183 20 100 20Z" fill="#4FC3F7" filter="url(#shadow)">
+        <animate attributeName="d"
+                 values="M100 20C55.8172 20 20 55.8172 20 100C20 119.866 26.6022 137.95 37.5313 151.72L20.4853 179.515C19.7143 180.785 20.3701 182.443 21.7161 182.909C23.0621 183.376 24.6469 182.596 25.4179 181.326L42.5 153C58.8549 164.887 78.4828 171.18 100 171.18C144.183 171.18 180 135.363 180 91.18C180 47 144.183 20 100 20Z;
+                     M100 25C55.8172 25 25 60.8172 25 105C25 124.866 31.6022 142.95 42.5313 156.72L25.4853 184.515C24.7143 185.785 25.3701 187.443 26.7161 187.909C28.0621 188.376 29.6469 187.596 30.4179 186.326L47.5 158C63.8549 169.887 83.4828 176.18 105 176.18C149.183 176.18 185 140.363 185 96.18C185 52 149.183 25 105 25Z;
+                     M100 20C55.8172 20 20 55.8172 20 100C20 119.866 26.6022 137.95 37.5313 151.72L20.4853 179.515C19.7143 180.785 20.3701 182.443 21.7161 182.909C23.0621 183.376 24.6469 182.596 25.4179 181.326L42.5 153C58.8549 164.887 78.4828 171.18 100 171.18C144.183 171.18 180 135.363 180 91.18C180 47 144.183 20 100 20Z"
+                 dur="4s" repeatCount="indefinite" fill="freeze"/>
+    </path>
+
+    <circle cx="70" cy="110" r="15" fill="#8BC34A">
+        <animate attributeName="cy" values="110; 105; 110" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="15; 17; 15" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="100" cy="110" r="15" fill="#8BC34A">
+        <animate attributeName="cy" values="110; 115; 110" dur="2.5s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="15; 17; 15" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="130" cy="110" r="15" fill="#8BC34A">
+        <animate attributeName="cy" values="110; 105; 110" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="15; 17; 15" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="85" cy="65" r="5" fill="#424242">
+        <animate attributeName="cy" values="65; 67; 65" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="115" cy="65" r="5" fill="#424242">
+        <animate attributeName="cy" values="65; 63; 65" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+</svg>

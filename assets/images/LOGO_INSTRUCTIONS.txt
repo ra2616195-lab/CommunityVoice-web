@@ -1,0 +1,70 @@
+========================================
+LOGO IMAGE INSTRUCTIONS
+========================================
+
+This folder should contain your application logo.
+
+REQUIRED FILE:
+--------------
+File name: logo.png
+Location: assets/images/logo.png
+
+SPECIFICATIONS:
+---------------
+- Format: PNG (with transparent background recommended)
+- Dimensions: 300x300 pixels (recommended)
+- Aspect Ratio: Square or horizontal rectangle
+- File Size: Less than 500KB
+- Color Scheme: Should match your brand/theme
+
+HOW TO ADD YOUR LOGO:
+---------------------
+1. Create or obtain your logo image
+2. Resize it to approximately 300x300 pixels
+3. Save it as "logo.png"
+4. Place it in this folder (assets/images/)
+5. The application will automatically display it
+
+TEMPORARY SOLUTION:
+-------------------
+If you don't have a logo yet, you can:
+
+Option 1 - Use a placeholder:
+   - Download a free logo placeholder from:
+     * https://via.placeholder.com/300x300.png
+     * https://placehold.co/300x300/0d6efd/white?text=CommunityVoice
+   - Save it as logo.png in this folder
+
+Option 2 - Create a simple logo:
+   - Use a free online tool like:
+     * Canva (canva.com)
+     * LogoMakr (logomakr.com)
+     * FreeLogoDesign (freelogodesign.org)
+   - Design a simple logo with "CV" or "CommunityVoice" text
+   - Download and save as logo.png
+
+Option 3 - Use text-based logo:
+   - You can modify the navbar to show text instead of image
+   - Edit includes/navbar.php and replace the <img> tag with text
+
+DESIGN TIPS:
+------------
+- Keep it simple and recognizable
+- Use colors that represent community/governance
+- Make it readable at different sizes
+- Consider using:
+  * Blue tones (trust, professionalism)
+  * Green tones (growth, environment)
+  * Icons like: megaphone, lightbulb, people, city
+
+SUGGESTED COLOR SCHEME:
+-----------------------
+Based on the application theme:
+- Primary: #0d6efd (Blue)
+- Secondary: #6c757d (Gray)
+- Accent: #198754 (Green)
+- Background: White or transparent
+
+========================================
+Need help? Check the README.md file
+========================================
